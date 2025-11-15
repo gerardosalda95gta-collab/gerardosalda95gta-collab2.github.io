@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posicionamiento Web Estratégico - Gerardo Saldaña Román</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+<body>
+
+    <header>
+        <h1>Guía de Posicionamiento Web Estratégico</h1>
+        <p>Aprende los conceptos clave para dominar la visibilidad en línea.</p>
+    </header>
+
+    <main>
+        <section id="capsulas-conceptos">
+            <h2>Conceptos Esenciales de Visibilidad</h2>
+
+            <div class="capsula" onclick="mostrarInfo('seo')">
+                <h3>¿Qué es el SEO?</h3>
+                <p>un conjunto de técnicas para mejorar la visibilidad de un sitio web en los resultados orgánicos (no pagados) de los motores de búsqueda como Google. El objetivo es atraer tráfico de calidad y posicionar la web lo más alto posible en los resultados para que los usuarios la encuentren fácilment</p>
+				<img src="https://gscreativas.com/blog/wp-content/uploads/2021/05/tendencias-seo-2020.jpg" alt="Descripción de la imagen">
+            </div>
+
+            <div class="capsula" onclick="mostrarInfo('sem')">
+                <h3>¿Qué es el SEM?</h3>
+                <p>es una estrategia de marketing digital que consiste en usar publicidad de pago para aumentar la visibilidad de un sitio web en los motores de búsqueda como Google, mediante anuncios que aparecen en los resultados de búsqueda.</p>
+				<img src=https://reportenoreste.com/wp-content/uploads/2020/01/SEO-y-SEO.jpg" alt="Descripción de la imagen">
+            </div>
+        </section>
+
+        <section id="visibilidad">
+            <h2>Visibilidad en los Resultados de Búsqueda</h2>
+            <p>La visibilidad se refiere a qué tan fácil es para los usuarios encontrar tu sitio web cuando buscan palabras clave relevantes. Mejorar tu **SEO** y **SEM** te coloca en las primeras posiciones, incrementando el tráfico y las oportunidades de negocio.</p>
+            <ul>
+                <li>**Orgánica (SEO):** Resultados gratuitos y a largo plazo.</li>
+                <li>**Pagada (SEM):** Anuncios inmediatos con inversión.</li>
+                <li>**Clave del éxito:** Una estrategia que combine ambas.</li>
+            </ul>
+        </section>
+    </main>
+
+    <div id="modal-info" class="modal">
+        <div class="modal-content">
+            <span class="cerrar-modal" onclick="ocultarInfo()">&times;</span>
+            <h3 id="modal-titulo"></h3>
+            <p id="modal-texto"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Desarrollado por: **Gerardo Saldaña Román**</p>
+        <p>&copy; 2025. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    </body>
+</html>
